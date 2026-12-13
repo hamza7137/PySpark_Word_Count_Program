@@ -22,3 +22,6 @@ word_counts = words.map(lambda word: (word, 1)).reduceByKey(lambda a, b: a + b)
 
 # Save the word counts to an output file
 word_counts.saveAsTextFile(r"D:\Hamza\PREPZEE - AWS DE\PySpark_Word_Count_Program\output")
+
+# Stop SparkContext
+sc.stop()
